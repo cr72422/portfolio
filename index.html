@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soumya Jain | Software Storefront</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">SOUMYA.<span>dev</span></div>
+        <ul class="nav-links">
+            <li><a href="#" onclick="showPage('home')" class="active" id="nav-home">Storefront</a></li>
+            <li><a href="#" onclick="showPage('projects')" id="nav-projects">Catalog</a></li>
+            <li><a href="#" onclick="showPage('skills')" id="nav-skills">Tech Specs</a></li>
+            <li><a href="#" onclick="showPage('badges')" id="nav-badges">Verified Badges</a></li>
+        </ul>
+        <a href="mailto:soumyajain2430@gmail.com" class="btn-primary">Contact Me</a>
+    </nav>
+
+    <section id="home" class="page-section active-page slide-in">
+        <div class="hero">
+            <div class="promo-badge">Available for SDE Roles</div>
+            <h1>Engineering <span class="highlight">Data</span> & <span class="highlight">Systems</span></h1>
+            <p>Transforming raw data into actionable insights through robust pipelines and intelligent applications.</p>
+            <button class="btn-primary large" onclick="showPage('projects')">Browse My Work</button>
+        </div>
+
+        <div class="store-features">
+            <div class="feature-box">
+                <span class="feature-icon">🚀</span>
+                <h3>Data Analyst Intern</h3>
+                <p>iStudios • Nov - Dec 2025</p>
+                <p class="feature-detail">Reduced manual reporting by 40% via automated Python ETL flows.</p>
+            </div>
+            <div class="feature-box">
+                <span class="feature-icon">⚙️</span>
+                <h3>Backend Architecture</h3>
+                <p>Spring Boot & Django</p>
+                <p class="feature-detail">Building secure, scalable REST APIs with robust persistence.</p>
+            </div>
+            <div class="feature-box">
+                <span class="feature-icon">📊</span>
+                <h3>ML & Pipelines</h3>
+                <p>Prefect & FastAPI</p>
+                <p class="feature-detail">Orchestrating containerized workflows and LLM inferences.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="page-section hidden">
+        <div class="catalog-header">
+            <h2>Product Catalog</h2>
+            <div class="filters">
+                <button class="filter-btn active-filter" onclick="filterProjects('all')">All Products</button>
+                <button class="filter-btn" onclick="filterProjects('data')">Data Pipelines</button>
+                <button class="filter-btn" onclick="filterProjects('fullstack')">Full-Stack</button>
+                <button class="filter-btn" onclick="filterProjects('ai')">AI & ML</button>
+            </div>
+        </div>
+
+        <div class="product-grid">
+            <div class="product-card" data-category="data">
+                <div class="product-image data-bg"></div>
+                <div class="product-info">
+                    <span class="category-tag">Data Engineering</span>
+                    <h3>NYC Taxi ETL Pipeline</h3>
+                    <p>Production ETL pipeline orchestrating 50K+ records using Prefect 3, Docker, and PostgreSQL.</p>
+                    <div class="card-footer">
+                        <span class="tech">Prefect | Docker</span>
+                        <a href="https://github.com/cr72422" class="btn-secondary">View Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="fullstack">
+                <div class="product-image fullstack-bg"></div>
+                <div class="product-info">
+                    <span class="category-tag">Full-Stack Web</span>
+                    <h3>Expense Tracker System</h3>
+                    <p>Spring Boot REST backend with MongoDB and a responsive Thymeleaf/Bootstrap frontend.</p>
+                    <div class="card-footer">
+                        <span class="tech">Java | Spring Boot</span>
+                        <a href="https://github.com/cr72422" class="btn-secondary">View Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="ai">
+                <div class="product-image ai-bg"></div>
+                <div class="product-info">
+                    <span class="category-tag">Machine Learning</span>
+                    <h3>Fraudintell</h3>
+                    <p>LLM-Powered fraud detection pipeline via FastAPI with natural-language explanation endpoints.</p>
+                    <div class="card-footer">
+                        <span class="tech">FastAPI | Scikit-Learn</span>
+                        <a href="https://github.com/cr72422" class="btn-secondary">View Code</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="data">
+                <div class="product-image data-bg2"></div>
+                <div class="product-info">
+                    <span class="category-tag">Analytics</span>
+                    <h3>E-Commerce Sales Platform</h3>
+                    <p>End-to-end data pipeline on 100K+ records with KPI dashboards and cohort segmentation.</p>
+                    <div class="card-footer">
+                        <span class="tech">Python | SQL</span>
+                        <a href="https://github.com/cr72422" class="btn-secondary">View Code</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card" data-category="data">
+                <div class="product-image data-bg"></div>
+                <div class="product-info">
+                    <span class="category-tag">Quant Finance</span>
+                    <h3>Quant Engine</h3>
+                    <p>Automated Risk & Alpha Suite computing VaR, Sharpe Ratio, and Max Drawdown with backtesting.</p>
+                    <div class="card-footer">
+                        <span class="tech">Python | Pandas</span>
+                        <a href="https://github.com/cr72422" class="btn-secondary">View Code</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="page-section hidden">
+        <div class="specs-header">
+            <h2>Technical Specifications</h2>
+            <p>The infrastructure powering every build.</p>
+        </div>
+        
+        <div class="specs-layout">
+            <div class="spec-table-container">
+                <table class="spec-table">
+                    <tr>
+                        <th>Core Languages</th>
+                        <td>Python, Java 17, SQL, C/C++, JavaScript, Bash</td>
+                    </tr>
+                    <tr>
+                        <th>Data & ML</th>
+                        <td>Pandas, NumPy, Scikit-Learn, TensorFlow, LangChain, RAG</td>
+                    </tr>
+                    <tr>
+                        <th>Engineering & MLOps</th>
+                        <td>Prefect 3, Docker, GitHub Actions, GCP, ETL Pipelines, CI/CD</td>
+                    </tr>
+                    <tr>
+                        <th>Frameworks</th>
+                        <td>Spring Boot, FastAPI, Django, Thymeleaf, Bootstrap 5</td>
+                    </tr>
+                    <tr>
+                        <th>Databases</th>
+                        <td>PostgreSQL, MongoDB, MySQL, SQLAlchemy, asyncpg</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="badges" class="page-section hidden">
+        <div class="badges-header">
+            <h2>Verified Credentials</h2>
+            <p>Official certifications and academic foundations.</p>
+        </div>
+
+        <div class="edu-banner">
+            <div class="edu-content">
+                <span class="edu-label">Origin</span>
+                <h3>Manipal Institute of Technology</h3>
+                <p>B.Tech Computer Engineering (AI Minor) • 2023 - 2027</p>
+            </div>
+            <div class="edu-content">
+                <span class="edu-label">Foundation</span>
+                <h3>City Montessori School</h3>
+                <p>High School Diploma (94.5%) • Graduated 2022</p>
+            </div>
+        </div>
+
+        <div class="cert-grid">
+            <div class="cert-card">
+                <div class="cert-logo google">GCP</div>
+                <p>Digital Transformation</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-logo ibm">IBM</div>
+                <p>AI Fundamentals</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-logo prefect">Prefect</div>
+                <p>Prefect 101</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-logo docker">Docker</div>
+                <p>Getting Started</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-logo hackerrank">Code</div>
+                <p>Interview Prep</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-logo uiuc">UIUC</div>
+                <p>Data Structures</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-logo tata">Tata</div>
+                <p>GenAI Analytics</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-logo tcs">TCS</div>
+                <p>Cybersecurity</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
